@@ -1,1 +1,1 @@
-# edgeedu
+# EdgeEdu
